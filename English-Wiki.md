@@ -1,6 +1,6 @@
-What PSE: Modded Survivors changes for survivors from other mods, with the numbers. The addon runs on top of [Primary Skill Evolution](https://github.com/GreenAlen22/rorr-PrimarySkillEvolution) and uses its mechanics; how each of them works is in the [Primary Skill Evolution wiki](https://github.com/GreenAlen22/rorr-PrimarySkillEvolution/wiki). This page covers which modded survivor gets which mechanic. Click a section to open it.
+Which Primary Skill Evolution mechanics survivors from other mods get, with the numbers. How each mechanic works is in the [Primary Skill Evolution wiki](https://github.com/GreenAlen22/rorr-PrimarySkillEvolution/wiki). The short version of this page is in the [README](https://github.com/GreenAlen22/rorr-PSE-Modded-Survivors). Click a section to open it.
 
-Only survivors whose mods are installed are affected. The addon skips the rest.
+The addon changes only survivors whose mods are installed.
 
 <details>
 <summary><strong>Gunners</strong>: magazine, active reload, mouse aim</summary>
