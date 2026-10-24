@@ -7,7 +7,7 @@ The addon changes only survivors whose mods are installed.
 
 Modded gunners get everything vanilla gunners have: a magazine, a reload on Action with its window, Perfect Reload, and shots toward the cursor when the vanilla mouse aim option is on.
 
-Everyone gets Perfect Reload's attack speed, but its lifesteal counts only bullets from the survivor's own primary. So Executioner, Reclaimer, Greater Wisp, Archaic Wisp and Captain heal. Projectiles (REX's syringes, Zerimp's bubbles, Hunter's beams, Technician's wrench) and the shots of Wisp, Nautilus and Scavenger give only the attack speed.
+Everyone gets Perfect Reload's attack speed, but its lifesteal counts only bullets from the survivor's own primary. So Executioner, Reclaimer, Greater Wisp, Archaic Wisp, Captain, Admiral, H.3.L.P.3.R. with DUSTER FLAK-GUN and HAN-D with ASSUALT heal. Projectiles (REX's syringes, Zerimp's bubbles, Hunter's beams, Technician's wrench, H.3.L.P.3.R.'s rebar rocket) and the shots of Wisp, Nautilus and Scavenger give only the attack speed.
 
 | Survivor | Mod | Primary | Magazine | Reload | Aim cone |
 |---|---|---|:--:|:--:|:--:|
@@ -25,6 +25,14 @@ Everyone gets Perfect Reload's attack speed, but its lifesteal counts only bulle
 | Nautilus | Lose Humanity | primary | 5 | 1.3 s | ±30° |
 | Scavenger | Lose Humanity | primary | 4 | 1.6 s | ±20° |
 | Captain | Captain Returns | Vulcan Shotgun | 3 volleys | 1.6 s | ±20° |
+| Admiral | Worlds Incursion | Heavy Pistol | 5 | 1.6 s | ±35° |
+| Admiral | Worlds Incursion | Stun Pistol | 5 | 1.4 s | ±35° |
+| H.3.L.P.3.R. | Worlds Incursion | DUSTER FLAK-GUN | 5 | 1.6 s | ±20° |
+| H.3.L.P.3.R. | Worlds Incursion | WRANGLER REBAR-CANNON | 4 | 1.7 s | no aim |
+| Reclaimer | Worlds Incursion | Hammer AR | 4 | 1.6 s | ±25° |
+| Reclaimer | Worlds Incursion | Prybar AR | 11 | 1.3 s | ±30° |
+| Reclaimer | Worlds Incursion | Chisel Shotgun | 5 | 1.7 s | ±20° |
+| HAN-D | Worlds Incursion | ASSUALT | 3 volleys | 1.5 s | ±25° |
 
 Reload times are at base attack speed. One round pays for:
 
@@ -32,6 +40,10 @@ Reload times are at base attack speed. One round pays for:
 - Reclaimer's Chisel Shotgun, Zerimp's bubble, Technician's wrench: one shot.
 - Hunter: one beam. If you hold the button, releasing it fires a second beam that costs one more round, or 4 if it is charged.
 - Captain: one volley, paid when you release it.
+- H.3.L.P.3.R.: one flak shot, or one rebar rocket. The rocket flies straight, as without the addon.
+- HAN-D with ASSUALT: one volley of three bullets.
+
+Worlds Incursion also gives vanilla survivors new primaries. HAN-D with ASSUALT is a gunner from the table above and has no stamina or finisher while it is picked. Bandit's Scatter, Enforcer's Trenchboom and Engineer's Blastgun already have a stock of rounds that recharges, so they keep it and get only shots toward the cursor: ±20°, ±25° and ±20°. They have no reload window and no Perfect Reload.
 
 </details>
 
@@ -62,6 +74,7 @@ The finisher has no signature effect. The blast around the survivor, the knock-u
 | Macrobic Predator | Lose Humanity | primary | 3 |
 | Tardigrade | Lose Humanity | primary | 2 |
 | MULE | Starstorm Returns | Interference Removal | 8 |
+| Warrior | Worlds Incursion | HERO SLASH | 6 |
 
 As with vanilla survivors, a full stamina bar lasts about four seconds of nonstop strikes, so fast survivors fit more strikes into it and slow ones fewer.
 
@@ -80,6 +93,10 @@ Gigachad has two primaries to pick from, Stab and Sparta, and each has its own b
 ### Gin
 
 Wet Slap hits about eight times a second for 15% damage, three times as often as vanilla melee survivors. That's why Gin's stamina bar holds 30 strikes and the rage meter takes 90 strikes to fill instead of 30.
+
+### Warrior
+
+HERO SLASH is a three-swing combo, and each swing spends stamina and fills rage. The swings don't speed up with attack speed, so Rage's +20% attack speed gives Warrior nothing.
 
 ### Lose Humanity monsters
 
