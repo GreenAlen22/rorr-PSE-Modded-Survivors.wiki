@@ -3,6 +3,25 @@ Which Primary Skill Evolution mechanics survivors from other mods get, with the 
 The addon changes only survivors whose mods are installed.
 
 <details>
+<summary><strong>Survivor mods</strong>: where to get them</summary>
+
+- [Captain Returns](https://thunderstore.io/c/risk-of-rain-returns/p/CoolLoaders_Inc/CaptainReturns/) by CoolLoaders_Inc
+- [Fishmonger](https://thunderstore.io/c/risk-of-rain-returns/p/SmoothSpatula/Fishmonger/) by SmoothSpatula
+- [Gigachad](https://thunderstore.io/c/risk-of-rain-returns/p/GreenAlen22/Gigachad/) by GreenAlen22
+- [Gin](https://thunderstore.io/c/risk-of-rain-returns/p/cginc/GinMod/) by cginc
+- [Hunter](https://thunderstore.io/c/risk-of-rain-returns/p/ANXvariable/Hunter/) by ANXvariable
+- [Lose Humanity](https://thunderstore.io/c/risk-of-rain-returns/p/Neorit/LoseHumanity/) by Neorit
+- [Reclaimer](https://thunderstore.io/c/risk-of-rain-returns/p/GIC/Reclaimer/) by GIC
+- [Revenant](https://thunderstore.io/c/risk-of-rain-returns/p/LostGearProductions/Revenant/) by LostGearProductions
+- [Risk of Rex Returns](https://thunderstore.io/c/risk-of-rain-returns/p/syntaxevasion/RiskOfRexReturns/) by syntaxevasion
+- [RMT Jam](https://thunderstore.io/c/risk-of-rain-returns/p/RoRRModdingToolkit/Jam/) by RoRRModdingToolkit
+- [Starstorm Returns](https://thunderstore.io/c/risk-of-rain-returns/p/RobomandosLab/StarstormReturns/) by RobomandosLab
+- [Worlds Incursion](https://thunderstore.io/c/risk-of-rain-returns/p/GIC/Worlds_Incursion/) by GIC
+- [Zerimp](https://thunderstore.io/c/risk-of-rain-returns/p/ANXvariable/Zerimp_Returns/) by ANXvariable
+
+</details>
+
+<details>
 <summary><strong>Gunners</strong>: magazine, active reload, mouse aim</summary>
 
 Modded gunners get everything vanilla gunners have: a magazine, a reload on Action with its window, Perfect Reload, and shots toward the cursor when the vanilla mouse aim option is on.
